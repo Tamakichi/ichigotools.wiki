@@ -1,1 +1,2 @@
-Welcome to the ichigotools wiki!
+#ichigotoolsコマンド仕様
+
